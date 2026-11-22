@@ -1244,3 +1244,38 @@
 - [Bohemian Bookshelf](https://open.kattis.com/contests/vnaguu/problems/bohemianbookshelf)
 - [Follower Forensics](https://open.kattis.com/contests/vnaguu/problems/followerforensics)
 - [Jump](https://open.kattis.com/contests/vnaguu/problems/jump)
+
+## 6 november 2026 
+[*Kattis event*] (https://open.kattis.com/contests/pkregp)
+[Add Two Numbers](https://open.kattis.com/contests/pkregp/problems/addtwonumbers)
+[Vandalism](https://open.kattis.com/contests/pkregp/problems/vandalism)
+[Dralinpome](https://open.kattis.com/contests/pkregp/problems/dralinpome)
+[Austere Sign](https://open.kattis.com/contests/pkregp/problems/austere)
+[Koehandel](https://open.kattis.com/contests/pkregp/problems/koehandel)
+[Bottle of New Port](https://open.kattis.com/contests/pkregp/problems/bottleofnewport)
+[Cryptlet](https://open.kattis.com/contests/pkregp/problems/cryptlet)
+[Hidden Sequence](https://open.kattis.com/contests/pkregp/problems/hiddensequence)
+[Inverse Sum](https://open.kattis.com/contests/pkregp/problems/inverse)
+[Journal Publication](https://open.kattis.com/contests/pkregp/problems/journalpublication)
+[Entropy Evasion](https://open.kattis.com/contests/pkregp/problems/entropyevasion)
+[Ingredient Intervals](https://open.kattis.com/contests/pkregp/problems/ingredientintervals)
+[Landgrave](https://open.kattis.com/contests/pkregp/problems/landgrave)
+[Alto Adaptation](https://open.kattis.com/contests/pkregp/problems/altoadaptation)
+[Calculation Obfuscation](https://open.kattis.com/contests/pkregp/problems/calculationobfuscation)
+[Genealogy Gumbo](https://open.kattis.com/contests/pkregp/problems/genealogygumbo)
+
+## 20 november 2026 
+[*Kattis event*] https://open.kattis.com/contests/ufnyis
+[Sort Two Numbers](https://open.kattis.com/contests/ufnyis/problems/sorttwonumbers)
+[Split the bill](https://open.kattis.com/contests/ufnyis/problems/splitthebill)
+[Fighting Fraud](https://open.kattis.com/contests/ufnyis/problems/fightingfraud)
+[Lyrical Leisure](https://open.kattis.com/contests/ufnyis/problems/lyricalleisure)
+[Attractiong Attendees](https://open.kattis.com/contests/ufnyis/problems/attractingattendees)
+[Crosses and Circles](https://open.kattis.com/contests/ufnyis/problems/crossesandcircles)
+[Bye Bye Bilbo](https://open.kattis.com/contests/ufnyis/problems/byebyebilbo)
+[Keeping Cows](https://open.kattis.com/contests/ufnyis/problems/keepingcows)
+[Incremented Itinerary](https://open.kattis.com/contests/ufnyis/problems/incrementeditinerary)
+[Historical Hits](https://open.kattis.com/contests/ufnyis/problems/historicalhits)
+[Junior Joining](https://open.kattis.com/contests/ufnyis/problems/juniorjoining)
+[Delphi Danger](https://open.kattis.com/contests/ufnyis/problems/delphidanger)
+
