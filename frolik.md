@@ -12,38 +12,27 @@ Some of them we arrange ourselves, others we participate in jointly.
 ## [NCPC – Nordic Collegiate Programming Contest](https://nordic.icpc.io)
 
 
-NPCP, sometimes known as _Danmarksmesterskaberne i programmering_, is the “official” yearly Nordic programming contest for universities with a few hundred participants in the Nordic countries.
-NCPC is the first step on a series of events culminating in the ICPC world finals.
+NCPC, sometimes known as _Danmarksmesterskaberne i programmering_, is the “official” yearly Nordic programming contest for universities, with a few hundred participants in the Nordic countries.
+NCPC is the first step on a series of events culminating in the ICPC World Finals.
 
-NCPC is five hours of programming in teams of three, registration required (to be announced at the NCPC website). The problem quality is extremely high; the easiest problems are like easy Lille Kat, the atmosphere is super, so _everybody_ should participate.
+NCPC is five hours of programming in teams of three; registration is required (announced on the [NCPC website](https://nordic.icpc.io)). The problem quality is extremely high; the easiest problems are like easy Lille Kat, the atmosphere is super, so _everybody_ should participate.
 
-**Next event: 4 October 2025, 10:00–19:00.**
+**Next NCPC: Saturday 9 October 2027.**
 
-### Road to NCPC
-
-
-* **Fri 19 Sep, 16-19**.  [Lille Kat 2025:08](https://open.kattis.com/contests/mke9to). Normal Lille Kat (with pizza!), but we’ve put all of NCPC 2024 on the task list, so you can revisit last year’s NCPC
-* **Wed 24 Sep, 16**. How to NCPC. ITU students who participated in earlier years (and proceeded to the Northwest European Championships) will share a bunch of best practices for serious competition.
-* **Wed 1 Oct**. Registration closes. You _must_ register your by this date, see the [NCPC Website](https://nordic.icpc.io/ncpc2025/).
-
-The 2025 Copenhagen event is organised by _Netcompany_ and _Jobindex_ and held at ITU, in the Atrium; students from all IT educations in Copenhagen are welcome. More information and registration:
-* website for [NCPC](https://nordic.icpc.io/ncpc2025/), including link to registration. Registration is open since 26 August 2025.
-* Netcompany’s webpage for [DM i Programmering](https://netcompany.com/dm-i-programmering-2025/), [Danish Programming Champtionship](https://netcompany.com/danish-programming-championship-2025/)
-
+NCPC is held every year on a Saturday in early October, with a local site at ITU. In September, Lille Kat usually runs a “Road to NCPC”: a Lille Kat with the previous year’s NCPC problems, and a session where ITU students from earlier years share how to approach a serious contest.
 
 ## [Will Code for Drinks](https://thorehusfeldt.github.io/wcfd/)
 
-Held in the ITU Scrollbar, typically in November. Difficulty comparable to Lille Kat; but even more focussed on having fun. By now, one of the largest programming events in Scandinavia.
-Atmosphere is crazy. 
-
-* Next event is planned for February 2026 in the ITU Scrollbar.
+Held once a year in the ITU Scrollbar. Difficulty comparable to Lille Kat, but even more focussed on having fun. By now, one of the largest programming events in Scandinavia.
+Atmosphere is crazy.
 
 ## [NWERC –  Northwestern European Regional Contest](https://nwerc.eu)
 
-NWERC is a highly competitive annual event – the next next step above NCPC, and a qualifier for the World finals.
+NWERC is a highly competitive annual event – the next step above NCPC, and a qualifier for the World finals.
 ITU typically sponsors two or three teams to participate (travel and lodgings).
+It takes place every year in late November, somewhere in north-western Europe; see the [NWERC website](https://nwerc.eu).
 
-* Next event: 28–30 November 2025, Karlsruhe, Germany. Web page: [NWERC 2025](https://2025.nwerc.eu)
+**Next NWERC: 27–28 November 2027 (expected) in Nottingham, UK.**
 
 Team selection and coaching for NWERC is done by FroLiK.
 
