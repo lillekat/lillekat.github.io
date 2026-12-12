@@ -1138,6 +1138,8 @@
 
 ## 2026
 
+In 2026, Lille Kat was supported by the [Danish Data Science Academy (DDSA)](https://ddsa.dk).
+
 ### 13 February 2026
 
 [*Kattis event*](https://open.kattis.com/contests/f6p5uw)
@@ -1210,9 +1212,17 @@
 - [Brass Section](https://open.kattis.com/contests/wowjki/problems/brasssection)
 - [Metro Lines](https://open.kattis.com/contests/wowjki/problems/metrolines)
 
+### 17 April 2026
+
+Lille Kat joined [Will Code for Drinks 2026](https://wcfd26.kattis.com).
+
+Supported by [Accenture](https://www.accenture.com/dk-en).
+
 ### 18 September 2026
 
 [*Kattis event*](https://open.kattis.com/contests/upvyet)
+
+Supported by [Accenture](https://www.accenture.com/dk-en).
 
 - [Snake Hiss](https://open.kattis.com/contests/upvyet/problems/snakehiss)
 - [Baby Bites](https://open.kattis.com/contests/upvyet/problems/babybites)
@@ -1291,6 +1301,8 @@
 ### 11 December 2026
 
 [*Kattis event*](https://open.kattis.com/contests/qt3k7e)
+
+Supported by [Accenture](https://www.accenture.com/dk-en).
 
 - [Staying Frosty](https://open.kattis.com/contests/qt3k7e/problems/stayingfrosty)
 - [IsItHalloween.com](https://open.kattis.com/contests/qt3k7e/problems/isithalloween)

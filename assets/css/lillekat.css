@@ -204,6 +204,16 @@ body {
 .page-pastevents .content ul a { text-decoration: none; }
 .page-pastevents .content ul a:hover { text-decoration: underline; }
 
+/* Accenture's ">" before any link to Accenture, so the markdown stays a plain link. */
+.content a[href*="accenture.com"]::before {
+  content: "";
+  display: inline-block;
+  width: .7em;
+  height: .6em;
+  margin: 0 .15em 0 .05em;
+  background: url("../sponsors/accenture-mark.svg") no-repeat center / contain;
+}
+
 /* ---------- footer ---------- */
 
 .site-footer {
