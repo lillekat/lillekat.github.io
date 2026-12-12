@@ -1,4 +1,4 @@
-# Kattepasser håndbog
+# Kattepasserhåndbog
 
 En Kattepasser kan passe på Lille Kat lige som de selv vil, men her er et par råd fra en Kattepasser til en anden.
 
@@ -99,7 +99,7 @@ Få gerne styr på følgende et par uger inden semesteret går i gang:
 
 ### Efter (Under)
 
-- Udfyld expense settlement form
+- Udfyld expense settlement form (i Ibistic: **alias 140106**, **cost type 222001**, se *Kontering* nedenfor)
   - Send expense settlement form, kvitteringer for udlæg + billede af deltagerliste til Department support
 - Opdater Hjemmeside: tilføj opgaver under *past events* & fjern event fra *upcoming*
   - Brug gerne contestscraper fra terminalen, se [contestscraper/readme.md](contestscraper/readme.md)
@@ -113,6 +113,13 @@ Få gerne styr på følgende et par uger inden semesteret går i gang:
 - Nemlig.com:
   - Brug ITU's nemlig account 
   - email: departmentsupport@itu.dk
+
+### Kontering (Ibistic, udlæg)
+
+Tal at kende:
+
+- **Alias: 140106** (Lille Kat)
+- **Cost type: 222001** (typisk forplejning: pizza udefra, snacks, sodavand)
 
 ## Andre events
 
