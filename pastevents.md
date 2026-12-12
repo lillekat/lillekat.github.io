@@ -1208,8 +1208,9 @@
 - [Brass Section](https://open.kattis.com/contests/wowjki/problems/brasssection)
 - [Metro Lines](https://open.kattis.com/contests/wowjki/problems/metrolines)
 
-## 18 September 2026 
-[*Kattis event*] (https://open.kattis.com/contests/upvyet)
+## 18 September 2026
+
+[*Kattis event*](https://open.kattis.com/contests/upvyet)
 
 - [Snake Hiss](https://open.kattis.com/contests/upvyet/problems/snakehiss)
 - [Baby Bites](https://open.kattis.com/contests/upvyet/problems/babybites)
@@ -1227,7 +1228,9 @@
 - [Crossword](https://open.kattis.com/contests/upvyet/problems/crossword2)
 
 ## 2 October 2026
+
 [*Kattis event*](https://open.kattis.com/contests/vnaguu)
+
 - [The Cube](https://open.kattis.com/contests/vnaguu/problems/cube)
 - [Bijele](https://open.kattis.com/contests/vnaguu/problems/bijele)
 - [Odd Echo](https://open.kattis.com/contests/vnaguu/problems/oddecho)
@@ -1235,47 +1238,66 @@
 - [FYI](https://open.kattis.com/contests/vnaguu/problems/fyi)
 - [Inverse Case](https://open.kattis.com/contests/vnaguu/problems/inversecase)
 - [km/h](https://open.kattis.com/contests/vnaguu/problems/kmh)
-- [Arithmetic Adaption](https://open.kattis.com/contests/vnaguu/problems/arithmeticadaptation)
+- [Arithmetic Adaptation](https://open.kattis.com/contests/vnaguu/problems/arithmeticadaptation)
 - [Crochet Competition](https://open.kattis.com/contests/vnaguu/problems/crochetcompetition)
 - [Instagraph](https://open.kattis.com/contests/vnaguu/problems/instagraph)
 - [Gotta Trade Some of 'Em](https://open.kattis.com/contests/vnaguu/problems/gottatradesomeofem)
-- [Eqyptian Equality](https://open.kattis.com/contests/vnaguu/problems/egyptianequality)
+- [Egyptian Equality](https://open.kattis.com/contests/vnaguu/problems/egyptianequality)
 - [Dune Dash](https://open.kattis.com/contests/vnaguu/problems/dunedash)
 - [Bohemian Bookshelf](https://open.kattis.com/contests/vnaguu/problems/bohemianbookshelf)
 - [Follower Forensics](https://open.kattis.com/contests/vnaguu/problems/followerforensics)
 - [Jump](https://open.kattis.com/contests/vnaguu/problems/jump)
 
-## 6 november 2026 
-[*Kattis event*] (https://open.kattis.com/contests/pkregp)
-[Add Two Numbers](https://open.kattis.com/contests/pkregp/problems/addtwonumbers)
-[Vandalism](https://open.kattis.com/contests/pkregp/problems/vandalism)
-[Dralinpome](https://open.kattis.com/contests/pkregp/problems/dralinpome)
-[Austere Sign](https://open.kattis.com/contests/pkregp/problems/austere)
-[Koehandel](https://open.kattis.com/contests/pkregp/problems/koehandel)
-[Bottle of New Port](https://open.kattis.com/contests/pkregp/problems/bottleofnewport)
-[Cryptlet](https://open.kattis.com/contests/pkregp/problems/cryptlet)
-[Hidden Sequence](https://open.kattis.com/contests/pkregp/problems/hiddensequence)
-[Inverse Sum](https://open.kattis.com/contests/pkregp/problems/inverse)
-[Journal Publication](https://open.kattis.com/contests/pkregp/problems/journalpublication)
-[Entropy Evasion](https://open.kattis.com/contests/pkregp/problems/entropyevasion)
-[Ingredient Intervals](https://open.kattis.com/contests/pkregp/problems/ingredientintervals)
-[Landgrave](https://open.kattis.com/contests/pkregp/problems/landgrave)
-[Alto Adaptation](https://open.kattis.com/contests/pkregp/problems/altoadaptation)
-[Calculation Obfuscation](https://open.kattis.com/contests/pkregp/problems/calculationobfuscation)
-[Genealogy Gumbo](https://open.kattis.com/contests/pkregp/problems/genealogygumbo)
+## 6 November 2026
 
-## 20 november 2026 
-[*Kattis event*] https://open.kattis.com/contests/ufnyis
-[Sort Two Numbers](https://open.kattis.com/contests/ufnyis/problems/sorttwonumbers)
-[Split the bill](https://open.kattis.com/contests/ufnyis/problems/splitthebill)
-[Fighting Fraud](https://open.kattis.com/contests/ufnyis/problems/fightingfraud)
-[Lyrical Leisure](https://open.kattis.com/contests/ufnyis/problems/lyricalleisure)
-[Attractiong Attendees](https://open.kattis.com/contests/ufnyis/problems/attractingattendees)
-[Crosses and Circles](https://open.kattis.com/contests/ufnyis/problems/crossesandcircles)
-[Bye Bye Bilbo](https://open.kattis.com/contests/ufnyis/problems/byebyebilbo)
-[Keeping Cows](https://open.kattis.com/contests/ufnyis/problems/keepingcows)
-[Incremented Itinerary](https://open.kattis.com/contests/ufnyis/problems/incrementeditinerary)
-[Historical Hits](https://open.kattis.com/contests/ufnyis/problems/historicalhits)
-[Junior Joining](https://open.kattis.com/contests/ufnyis/problems/juniorjoining)
-[Delphi Danger](https://open.kattis.com/contests/ufnyis/problems/delphidanger)
+[*Kattis event*](https://open.kattis.com/contests/pkregp)
 
+- [Add Two Numbers](https://open.kattis.com/contests/pkregp/problems/addtwonumbers)
+- [Vandalism](https://open.kattis.com/contests/pkregp/problems/vandalism)
+- [Dralinpome](https://open.kattis.com/contests/pkregp/problems/dralinpome)
+- [Austere Sign](https://open.kattis.com/contests/pkregp/problems/austere)
+- [Koehandel](https://open.kattis.com/contests/pkregp/problems/koehandel)
+- [Bottle of New Port](https://open.kattis.com/contests/pkregp/problems/bottleofnewport)
+- [Cryptlet](https://open.kattis.com/contests/pkregp/problems/cryptlet)
+- [Hidden Sequence](https://open.kattis.com/contests/pkregp/problems/hiddensequence)
+- [Inverse Sum](https://open.kattis.com/contests/pkregp/problems/inverse)
+- [Journal Publication](https://open.kattis.com/contests/pkregp/problems/journalpublication)
+- [Entropy Evasion](https://open.kattis.com/contests/pkregp/problems/entropyevasion)
+- [Ingredient Intervals](https://open.kattis.com/contests/pkregp/problems/ingredientintervals)
+- [Landgrave](https://open.kattis.com/contests/pkregp/problems/landgrave)
+- [Alto Adaptation](https://open.kattis.com/contests/pkregp/problems/altoadaptation)
+- [Calculation Obfuscation](https://open.kattis.com/contests/pkregp/problems/calculationobfuscation)
+- [Genealogy Gumbo](https://open.kattis.com/contests/pkregp/problems/genealogygumbo)
+
+## 20 November 2026
+
+[*Kattis event*](https://open.kattis.com/contests/ufnyis)
+
+- [Sort Two Numbers](https://open.kattis.com/contests/ufnyis/problems/sorttwonumbers)
+- [Split the Bill](https://open.kattis.com/contests/ufnyis/problems/splitthebill)
+- [Fighting Fraud](https://open.kattis.com/contests/ufnyis/problems/fightingfraud)
+- [Lyrical Leisure](https://open.kattis.com/contests/ufnyis/problems/lyricalleisure)
+- [Attracting Attendees](https://open.kattis.com/contests/ufnyis/problems/attractingattendees)
+- [Crosses and Circles](https://open.kattis.com/contests/ufnyis/problems/crossesandcircles)
+- [Bye Bye Bilbo](https://open.kattis.com/contests/ufnyis/problems/byebyebilbo)
+- [Keeping Cows](https://open.kattis.com/contests/ufnyis/problems/keepingcows)
+- [Incremented Itinerary](https://open.kattis.com/contests/ufnyis/problems/incrementeditinerary)
+- [Historical Hits](https://open.kattis.com/contests/ufnyis/problems/historicalhits)
+- [Junior Joining](https://open.kattis.com/contests/ufnyis/problems/juniorjoining)
+- [Delphi Danger](https://open.kattis.com/contests/ufnyis/problems/delphidanger)
+
+## 11 December 2026
+
+[*Kattis event*](https://open.kattis.com/contests/qt3k7e)
+
+- [Staying Frosty](https://open.kattis.com/contests/qt3k7e/problems/stayingfrosty)
+- [IsItHalloween.com](https://open.kattis.com/contests/qt3k7e/problems/isithalloween)
+- [Cold-puter Science](https://open.kattis.com/contests/qt3k7e/problems/cold)
+- [The N Days of Christmas](https://open.kattis.com/contests/qt3k7e/problems/thendaysofchristmas)
+- [Figure Skating](https://open.kattis.com/contests/qt3k7e/problems/figureskating)
+- [Last Christmas](https://open.kattis.com/contests/qt3k7e/problems/lastchristmas)
+- [Random Walking in a Winter Wonderland](https://open.kattis.com/contests/qt3k7e/problems/winterwonderland)
+- [Cookie Cutters](https://open.kattis.com/contests/qt3k7e/problems/cookiecutter)
+- [Holiday Stars](https://open.kattis.com/contests/qt3k7e/problems/holidaystars)
+- [Gift Construction](https://open.kattis.com/contests/qt3k7e/problems/klappkonstruktion)
+- [Sneaky Snowninjas](https://open.kattis.com/contests/qt3k7e/problems/snowninjas)
