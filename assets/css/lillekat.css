@@ -1,0 +1,216 @@
+/* Lille Kat — site styles. Colours taken from the 2026 cat. */
+
+:root {
+  --orange: #e07a12;
+  --orange-ink: #a85600;   /* links and headings on light background */
+  --ink: #1f1d1a;
+  --muted: #6b665e;
+  --bg: #fffdf9;
+  --band: #fbf3e8;
+  --rule: #ece3d6;
+  --code-bg: #f4eee5;
+  --rounded: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", system-ui, sans-serif;
+  --text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --orange: #f29a3a;
+    --orange-ink: #f5a855;
+    --ink: #f1ece4;
+    --muted: #aaa298;
+    --bg: #1a1816;
+    --band: #23201c;
+    --rule: #37322c;
+    --code-bg: #2a2622;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 1.0625rem/1.65 var(--text);
+  text-rendering: optimizeLegibility;
+}
+
+.inner {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ---------- header ---------- */
+
+.site-header {
+  background: var(--band);
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-grid {
+  display: grid;
+  grid-template-columns: 17rem 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 1.75rem;
+  padding-bottom: 1.25rem;
+}
+
+.brand-cat img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: rotate(-2deg);
+  transition: transform .25s ease;
+}
+.brand-cat:hover img { transform: rotate(1deg) scale(1.02); }
+
+.site-title {
+  margin: 0;
+  font-family: var(--rounded);
+  font-weight: 800;
+  font-size: clamp(2.75rem, 7vw, 4.25rem);
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+.site-title a { color: var(--orange); text-decoration: none; }
+
+.tagline {
+  margin: .6rem 0 1rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.45;
+  max-width: 24rem;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .95rem;
+  font-weight: 600;
+  font-size: .92rem;
+}
+.site-nav a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 1px;
+}
+.site-nav a:hover { border-bottom-color: var(--orange); }
+
+@media (max-width: 44rem) {
+  .header-grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    gap: .75rem;
+  }
+  .brand-cat { width: min(60vw, 15rem); }
+  .tagline { margin-left: auto; margin-right: auto; }
+  .site-nav { justify-content: center; }
+}
+
+/* ---------- content ---------- */
+
+.content { padding-top: 1.5rem; padding-bottom: 3rem; }
+
+.content h1, .content h2, .content h3 {
+  font-family: var(--rounded);
+  line-height: 1.2;
+  color: var(--ink);
+}
+.content h1 { font-size: 2rem; font-weight: 800; margin: 1.25rem 0 .75rem; }
+.content h2 {
+  font-size: 1.45rem;
+  font-weight: 750;
+  margin: 2.5rem 0 .75rem;
+  padding-bottom: .3rem;
+  border-bottom: 2px solid var(--rule);
+}
+.content h3 { font-size: 1.15rem; font-weight: 700; margin: 1.75rem 0 .5rem; }
+
+/* The home page repeats the site title as its own h1; the header already says it. */
+.page-home .content > h1:first-child { display: none; }
+
+.content a {
+  color: var(--orange-ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+.content a:hover { text-decoration-thickness: 2px; }
+
+.content p, .content ul, .content ol { margin: 0 0 1rem; }
+.content li { margin: .2rem 0; }
+.content li::marker { color: var(--orange); }
+
+.content strong { font-weight: 650; }
+
+.content img { max-width: 100%; height: auto; border-radius: 6px; }
+
+.content blockquote {
+  margin: 1.25rem 0;
+  padding: .25rem 0 .25rem 1rem;
+  border-left: 3px solid var(--orange);
+  color: var(--muted);
+}
+
+.content code {
+  font-family: var(--mono);
+  font-size: .9em;
+  background: var(--code-bg);
+  padding: .1em .35em;
+  border-radius: 4px;
+}
+.content pre {
+  background: var(--code-bg);
+  padding: .9rem 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  line-height: 1.45;
+}
+.content pre code { background: none; padding: 0; }
+
+.content table { border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+.content th, .content td { padding: .35rem .75rem; border-bottom: 1px solid var(--rule); text-align: left; }
+
+.content hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
+
+/* Past events: the year links right under the title stay in view while scrolling. */
+.page-pastevents .content > h1 + p {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0 0 1rem;
+  padding: .55rem 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--rule);
+  font-weight: 600;
+  word-spacing: .15em;
+}
+.page-pastevents .content > h1 + p a { text-decoration: none; }
+.page-pastevents .content > h1 + p a:hover { text-decoration: underline; }
+.page-pastevents .content h2 { scroll-margin-top: 3.25rem; }
+
+/* Past events: long problem lists read better in columns. */
+@media (min-width: 40rem) {
+  .page-pastevents .content ul { columns: 2; column-gap: 2rem; }
+}
+.page-pastevents .content li { margin: 0 0 .15rem; break-inside: avoid; }
+.page-pastevents .content ul a { text-decoration: none; }
+.page-pastevents .content ul a:hover { text-decoration: underline; }
+
+/* ---------- footer ---------- */
+
+.site-footer {
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: .9rem;
+  padding: 1.5rem 0 2.5rem;
+}
+.site-footer p { margin: .25rem 0; }
+.site-footer a { color: inherit; text-underline-offset: 2px; }
