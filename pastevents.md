@@ -1,5 +1,7 @@
 # Previous Lille Kats
 
+[2020](#2020) · [2021](#2021) · [2022](#2022) · [2023](#2023) · [2024](#2024) · [2025](#2025) · [2026](#2026)
+
 ## 2020
 
 ### 7 Feb 2020
@@ -202,7 +204,7 @@
 - [Russian Dolls](https://open.kattis.com/problems/russiandolls)
 - [Ocean's Anti-11 (Hard)](https://open.kattis.com/problems/anti11hard)
 
-## 12 Mar 2021
+### 12 Mar 2021
 
 [*Kattis event*](https://open.kattis.com/contests/gp2uo8)
 
@@ -217,7 +219,7 @@
 - [Forest Fire](https://open.kattis.com/problems/skogsbrand)
 - [House Building](https://open.kattis.com/problems/husbygge)
 
-## 26 Mar 2021
+### 26 Mar 2021
 
 [*Kattis event*](https://open.kattis.com/contests/rxd4tt)
 
@@ -232,7 +234,7 @@
 - [Liebespolygon](https://open.kattis.com/problems/lovepolygon)
 - [Wurmprobleme](https://open.kattis.com/problems/worm)
 
-## 9 Apr 2021
+### 9 Apr 2021
 
 [*Kattis event*](https://open.kattis.com/contests/edxm23)
 
@@ -251,7 +253,7 @@
 - [Teque](https://open.kattis.com/problems/teque)
 - [Bumped!](https://open.kattis.com/problems/bumped)
 
-## 7 May 2021
+### 7 May 2021
 
 [*Kattis event*](https://open.kattis.com/contests/vxp2yh)
 
@@ -267,7 +269,7 @@
 - [Alien Microwave](https://open.kattis.com/problems/alienmicrowave)
 - [Captured by Aliens](https://open.kattis.com/problems/capturedbyaliens)
 
-## 10 September 2021
+### 10 September 2021
 
 [*Kattis event*](https://open.kattis.com/contests/wnc9sa)
 
@@ -281,7 +283,7 @@
 - [Ligatures](https://open.kattis.com/problems/ligatures)
 - [Orteste vej](https://open.kattis.com/problems/ortestpath)
 
-## 24 September 2021
+### 24 September 2021
 
 [*Kattis event*](https://open.kattis.com/contests/ckdb8z)
 
@@ -295,7 +297,7 @@
 - [Can of Worms](https://open.kattis.com/problems/canofworms)
 - [3-Sided Dice](https://open.kattis.com/problems/3sideddice)
 
-## 8 October 2021
+### 8 October 2021
 
 [*Kattis event*](https://open.kattis.com/contests/msvksy)
 > Note that the event simply uses the problems from NCPC 2017
@@ -311,7 +313,7 @@
 - [Compass Card Sales](https://open.kattis.com/problems/compasscard)
 - [Hubtown](https://open.kattis.com/problems/hubtown)
 
-## 9 October 2021
+### 9 October 2021
 
 [*Kattis event*](https://ncpc21.kattis.com/standings)
 
@@ -329,7 +331,7 @@
 - [Locust Locus](https://open.kattis.com/problems/locustlocus)
 - [Marvelous Marathon](https://open.kattis.com/problems/marvelousmarathon)
 
-## 12 Nov 2021
+### 12 Nov 2021
 
 [*Kattis event*](https://wcfd21.kattis.com/standings)
 
@@ -342,7 +344,7 @@
 - [Game of Dice](https://open.kattis.com/problems/wcfd21.gameofdice)
 - [Handy Beer](https://open.kattis.com/problems/wcfd21.handybeer)
 
-## 26 Nov 2021
+### 26 Nov 2021
 
 [*Kattis event*](https://open.kattis.com/contests/g5r8pu)
 
@@ -359,7 +361,7 @@
 - [Tic Tac Toe](https://open.kattis.com/problems/tictactoe)
 - [Jail or Joyride](https://open.kattis.com/problems/jailorjoyride)
 
-## 10 Dec 2021
+### 10 Dec 2021
 
 [*Kattis event*](https://open.kattis.com/contests/qtqoc4/)
 
@@ -373,9 +375,9 @@
 - [Catmas Gifts](https://open.kattis.com/problems/catmasgifts)
 - [Shovelling Snow](https://open.kattis.com/problems/shovelling)
 
-# 2022
+## 2022
 
-## 11 Feb 2022
+### 11 Feb 2022
 
 [*Kattis event*](https://open.kattis.com/contests/xagu76) 
 
@@ -392,7 +394,7 @@
 - [Pizza Party!](https://open.kattis.com/problems/pizzaparty)
 - [Sword Counting](https://open.kattis.com/problems/swordcounting)
 
-## 25 Feb 2022
+### 25 Feb 2022
 
 [*Kattis event*](https://open.kattis.com/contests/rspo2h) 
 
@@ -405,7 +407,7 @@
 - [Olympus Måns](https://open.kattis.com/problems/olympusmans)
 - [Gule gummistøvler](https://open.kattis.com/problems/gulegummistoevler)
 
-## 11 Mar 2022
+### 11 Mar 2022
 
 [*Kattis event*](https://open.kattis.com/contests/fc9wgt) 
 
@@ -422,7 +424,7 @@
 - [Ski Resort](https://open.kattis.com/problems/skiresort)
 - [Prospecting](https://open.kattis.com/problems/prospecting)
 
-## 25 Mar 2022
+### 25 Mar 2022
 
 [*Kattis event*](https://open.kattis.com/contests/radfdp) 
 
@@ -442,7 +444,7 @@
 - [Diagonals](https://open.kattis.com/problems/diagonals)
 - [Dorm Room Divide](https://open.kattis.com/problems/dormroomdivide)
 
-## 06 May 2022
+### 06 May 2022
 
 [*Kattis event*](https://open.kattis.com/contests/sqdq7r) 
 
@@ -459,7 +461,7 @@
 - [Diagonals](https://open.kattis.com/problems/diagonals)
 - [Dorm Room Divide](https://open.kattis.com/problems/dormroomdivide)
 
-## 09 Sep 2022
+### 09 Sep 2022
 
 [*Kattis event*](https://open.kattis.com/contests/h3zkgt)
 
@@ -477,7 +479,7 @@
 - [Adding Up the Votes](https://open.kattis.com/contests/h3zkgt/problems/addingupthevotes)
 - [Evading a Monster](https://open.kattis.com/contests/h3zkgt/problems/evadingamonster)
 
-## 23 Sep 2022
+### 23 Sep 2022
 
 [*Kattis event*](https://open.kattis.com/contests/hviosv)
 
@@ -499,7 +501,7 @@
 - [exhaustingerrands](https://open.kattis.com/problems/exhaustingerrands)
 - [hecticharbour](https://open.kattis.com/problems/hecticharbour)
 
-## 7 Oct 2022
+### 7 Oct 2022
 
 [*Kattis event*](https://open.kattis.com/contests/vrszoe)
 
@@ -518,7 +520,7 @@
 - [familyfares](https://open.kattis.com/problems/familyfares)
 - [kleptocrat](https://open.kattis.com/problems/kleptocrat)
 
-## 28 Oct 2022
+### 28 Oct 2022
 
 [*Kattis event*](https://open.kattis.com/contests/pdimvb)
 
@@ -538,7 +540,7 @@
 - [icyitinerary](https://open.kattis.com/problems/icyitinerary)
 - [keyboardqueries](https://open.kattis.com/problems/keyboardqueries)
 
-## 11 Nov 2022
+### 11 Nov 2022
 
 [*Kattis event*](https://wcfd22.kattis.com/contests/wcfd22)
 
@@ -552,9 +554,9 @@
 - [hairofthedog](https://open.kattis.com/problems/wcfd22.hairofthedog)
 - [incrediblebartender](https://open.kattis.com/problems/wcfd22.incrediblebartender)
 
-# 2023
+## 2023
 
-## 10 Feb 2023
+### 10 Feb 2023
 
 [*Kattis event*](https://open.kattis.com/contests/ymferh)
 
@@ -574,7 +576,7 @@
 - [Faster Than Light](https://open.kattis.com/contests/ymferh/problems/fasterthanlight)
 - [ETA](https://open.kattis.com/contests/ymferh/problems/eta)
 
-## 24 Feb 2023
+### 24 Feb 2023
 
 [*Kattis event*](https://open.kattis.com/contests/tacyp6) 
 
@@ -590,7 +592,7 @@
 - [Birthday Gift](https://open.kattis.com/contests/tacyp6/problems/birthdaygift)
 - [Room Evacuation](https://open.kattis.com/contests/tacyp6/problems/roomevacuation)
 
-## 10 Mar 2023
+### 10 Mar 2023
 
 [*Kattis event*](https://open.kattis.com/contests/wtrjwe)
 
@@ -609,7 +611,7 @@
 - [Bog of Eternal Stench](https://open.kattis.com/contests/wtrjwe/problems/bogofeternalstench)
 - [Funny Games](https://open.kattis.com/contests/wtrjwe/problems/funnygames)
 
-## 24 Mar 2023
+### 24 Mar 2023
 
 [*Kattis event*](https://open.kattis.com/contests/k2p4ws)
 
@@ -629,7 +631,7 @@
 - [DNA](https://open.kattis.com/contests/k2p4ws/problems/dna)
 - [Copying DNA](https://open.kattis.com/contests/k2p4ws/problems/copyingdna)
 
-## 12 May 2023
+### 12 May 2023
 
 [*Kattis event*](https://open.kattis.com/contests/kxbd2s)
 
@@ -651,7 +653,7 @@
 - [Shopping Bags](https://open.kattis.com/contests/kxbd2s/problems/shoppingbags)
 - [Central String](https://open.kattis.com/contests/kxbd2s/problems/centralstring)
 
-## 08 Sep 2023
+### 08 Sep 2023
 
 [*Kattis event*](https://open.kattis.com/contests/p3d3fe) 
 
@@ -669,7 +671,7 @@
 - [Find the Box](https://open.kattis.com/contests/p3d3fe/problems/findthebox)
 - [Bikes vs Cars](https://open.kattis.com/contests/p3d3fe/problems/bikesvscars)
 
-## 22 Sep 2023
+### 22 Sep 2023
 
 [*Kattis event*](https://open.kattis.com/contests/pvrsc5) 
 
@@ -686,7 +688,7 @@
 - [Hraðskrif](https://open.kattis.com/contests/pvrsc5/problems/hradskrif)
 - [Frumtölutalning](https://open.kattis.com/contests/pvrsc5/problems/frumtolutalning)
 
-## 06 Oct 2023
+### 06 Oct 2023
 
 [*Kattis event*](https://open.kattis.com/contests/dsxtx4) 
 
@@ -703,7 +705,7 @@
 - [Kaffiskömmtun](https://open.kattis.com/contests/dsxtx4/problems/kaffiskommtun)
 - [DNA](https://open.kattis.com/contests/dsxtx4/problems/dna)
 
-## 24 Nov 2023
+### 24 Nov 2023
 
 [*Kattis event*](https://open.kattis.com/contests/seog3x) 
 
@@ -719,7 +721,7 @@
 - [A Complex Problem](https://open.kattis.com/contests/seog3x/problems/acomplexproblem)
 - [Add or Multiply](https://open.kattis.com/contests/seog3x/problems/addormultiply)
 
-## 08 Dec 2023
+### 08 Dec 2023
 
 [*Kattis event*](https://open.kattis.com/contests/cihtfc) 
 
@@ -736,9 +738,9 @@
 - [ChatNOI](https://open.kattis.com/contests/cihtfc/problems/chatnoi)
 - [A Tree and Two Edges](https://open.kattis.com/contests/cihtfc/problems/atreeandtwoedges)
 
-# 2024
+## 2024
 
-## 09 February 2024
+### 09 February 2024
 
 [*Kattis Event*](https://open.kattis.com/contests/ygc556) 
 
@@ -754,7 +756,7 @@
 - [Pickle Clicker](https://open.kattis.com/contests/ygc556/problems/pickleclicker)
 - [Cristian's Piano](https://open.kattis.com/contests/ygc556/problems/pianot)
 
-## 23 February 2024
+### 23 February 2024
 
 [*Kattis event*](https://open.kattis.com/contests/ock4c2) 
 
@@ -770,7 +772,7 @@
 - [Trafikverket's Plan](https://open.kattis.com/contests/ock4c2/problems/trafikverketsplan)
 - [Fire Hydrant](https://open.kattis.com/contests/ock4c2/problems/brandpost)
 
-## 15 March 2024
+### 15 March 2024
 
 [*Kattis event*](https://open.kattis.com/contests/ukxors)
 
@@ -786,7 +788,7 @@
 - [Candy Factory](https://open.kattis.com/contests/ukxors/problems/candyfactory)
 - [Avalanche](https://open.kattis.com/contests/ukxors/problems/laviner)
 
-## 5 April 2024
+### 5 April 2024
 
 [*Kattis event*](https://open.kattis.com/contests/eipbxq)
 
@@ -801,7 +803,7 @@
 - [Ray Chasing](https://open.kattis.com/contests/eipbxq/problems/raychasing)
 - [Lines of X](https://open.kattis.com/contests/eipbxq/problems/linesofx)
 
-## 3 May 2024
+### 3 May 2024
 
 [*Kattis event*](https://open.kattis.com/contests/uqi4p2) 
 
@@ -819,7 +821,7 @@
 - [Raðgreining 2](https://open.kattis.com/contests/uqi4p2/problems/radgreining2)
 - [Fibonacci Gjöf](https://open.kattis.com/contests/uqi4p2/problems/fibonaccigjof)
 
-## 20 September 2024
+### 20 September 2024
 
 [*Kattis event*](https://open.kattis.com/contests/v3f9y3)
 
@@ -838,7 +840,7 @@
 - [Bouquet](https://open.kattis.com/contests/v3f9y3/problems/bouquet)
 - [Team Coding](https://open.kattis.com/contests/v3f9y3/problems/teamcoding)
 
-## 27 September 2024
+### 27 September 2024
 
 [*Kattis event*](https://open.kattis.com/contests/fxfj4t) 
 
@@ -857,7 +859,7 @@
 - [Electronic Components](https://open.kattis.com/contests/fxfj4t/problems/electroniccomponents)
 - [Groups of Strangers](https://open.kattis.com/contests/fxfj4t/problems/groupsofstrangers)
 
-## 11 October 2024
+### 11 October 2024
 
 [*Kattis event*](https://open.kattis.com/contests/preqa4) 
 
@@ -874,7 +876,7 @@
 - [Whiteboard Space](https://open.kattis.com/contests/preqa4/problems/tavelutrymme)
 - [Whiteboard](https://open.kattis.com/contests/preqa4/problems/whiteboard)
 
-## 25 October 2024
+### 25 October 2024
 
 [*Kattis event*](https://open.kattis.com/contests/wmimo3) 
 
@@ -893,7 +895,7 @@
 - [Snake](https://open.kattis.com/contests/wmimo3/problems/snake)
 - [Colorful Trees](https://open.kattis.com/contests/wmimo3/problems/colorfultrees)
 
-## 29 November 2024
+### 29 November 2024
 
 [*Kattis event*](https://open.kattis.com/contests/qwb7eb) 
 
@@ -909,9 +911,9 @@
 - [Incredible Bartender](https://open.kattis.com/contests/qwb7eb/problems/incrediblebartender)
 - [Alcohol-Free Alternative](https://open.kattis.com/contests/qwb7eb/problems/alcoholfreealternative)
 
-# 2025
+## 2025
 
-## 7 February 2025
+### 7 February 2025
 
 [*Kattis event*](https://open.kattis.com/contests/cf4n27)
 
@@ -928,7 +930,7 @@
 - [Laundry](https://open.kattis.com/contests/cf4n27/problems/laundry)
 - [Theodor the Wizard](https://open.kattis.com/contests/cf4n27/problems/theodortrollkarlen)
 
-## 21 February 2025
+### 21 February 2025
 
 [*Kattis event*](https://open.kattis.com/contests/owh5nz)
 
@@ -947,7 +949,7 @@
 - [Big Factoring](https://open.kattis.com/contests/owh5nz/problems/bigfactoring)
 - [Danish](https://open.kattis.com/contests/owh5nz/problems/danska)
 
-## 7 March 2025
+### 7 March 2025
 
 [*Kattis event*](https://open.kattis.com/contests/mr6axs)
 
@@ -966,7 +968,7 @@
 - [Nested Dolls](https://open.kattis.com/contests/mr6axs/problems/nesteddolls)
 - [Tic Tac Toe](https://open.kattis.com/contests/mr6axs/problems/tictactoe)
 
-## 21 March 2025
+### 21 March 2025
 
 [*Kattis event*](https://open.kattis.com/contests/t7geuo)
 
@@ -983,7 +985,7 @@
 - [Dominos](https://open.kattis.com/contests/t7geuo/problems/dominos)
 - [Translators' Dinner](https://open.kattis.com/contests/t7geuo/problems/translatorsdinner)
 
-## 04 April 2025
+### 04 April 2025
 
 [*Kattis event*](https://open.kattis.com/contests/hoe2ak)
 
@@ -1002,7 +1004,7 @@
 - [Intelligence Infection](https://open.kattis.com/contests/hoe2ak/problems/intelligenceinfection)
 - [Knight's Marathon](https://open.kattis.com/contests/hoe2ak/problems/knightsmarathon)
 
-## 02 May 2025
+### 02 May 2025
 
 [*Kattis event*](https://open.kattis.com/contests/rddudb)
 
@@ -1022,7 +1024,7 @@
 - [Free the End](https://open.kattis.com/contests/rddudb/problems/freetheend)
 - [Remote Getaway](https://open.kattis.com/contests/rddudb/problems/remotegetaway)
 
-## 05 September 2025
+### 05 September 2025
 
 [*Kattis event*](https://open.kattis.com/contests/ukkxnk)
 
@@ -1039,7 +1041,7 @@
 - [Free Weights](https://open.kattis.com/contests/ukkxnk/problems/freeweights)
 - [Engineering Excellence](https://open.kattis.com/contests/ukkxnk/problems/engineeringexcellence)
 
-## 19 September 2025
+### 19 September 2025
 
 [*Kattis event*](https://open.kattis.com/contests/mke9to)
 
@@ -1058,7 +1060,7 @@
 - [Infinite Cash](https://open.kattis.com/contests/mke9to/problems/infinitecash)
 - [Double Deck](https://open.kattis.com/contests/mke9to/problems/doubledeck)
 
-## 24 October 2025
+### 24 October 2025
 
 [*Kattis event*](https://open.kattis.com/contests/xobvcg)
 
@@ -1078,7 +1080,7 @@
 - [Fractal Area](https://open.kattis.com/contests/xobvcg/problems/fractalarea)
 
 
-## 7 November 2025
+### 7 November 2025
 
 [*Kattis event*](https://open.kattis.com/contests/bge4kp)
 
@@ -1099,7 +1101,7 @@
 - [One Nail / One Hole](https://open.kattis.com/contests/bge4kp/problems/onenailonehole)
 
 
-## 14 November 2025
+### 14 November 2025
 
 [*Kattis event*](https://open.kattis.com/contests/gizqrp)
 
@@ -1118,7 +1120,7 @@
 - [Hockey Fans](https://open.kattis.com/contests/gizqrp/problems/hockeyfans)
 - [Wrapping Snowballs](https://open.kattis.com/contests/gizqrp/problems/wrappingsnowballs)
 
-## 28 November 2025
+### 28 November 2025
 
 [*Kattis event*](https://open.kattis.com/contests/fc3t9c)
 
@@ -1134,9 +1136,9 @@
 - [Catmas Gifts](https://open.kattis.com/contests/fc3t9c/problems/catmasgifts)
 - [Shovelling Snow](https://open.kattis.com/contests/fc3t9c/problems/shovelling)
 
-# 2026
+## 2026
 
-## 13 February 2026
+### 13 February 2026
 
 [*Kattis event*](https://open.kattis.com/contests/f6p5uw)
 
@@ -1155,7 +1157,7 @@
 - [Jewels Building](https://open.kattis.com/contests/f6p5uw/problems/jewelsbuilding)
 - [Hyper Smawk Bros](https://open.kattis.com/contests/f6p5uw/problems/hypersmawkbros)
 
-## 27 February 2026
+### 27 February 2026
 
 [*Kattis event*](https://open.kattis.com/contests/tp7hsi)
 
@@ -1174,7 +1176,7 @@
 - [Hidden Art](https://open.kattis.com/contests/tp7hsi/problems/hiddenart)
 - [Locking Doors](https://open.kattis.com/contests/tp7hsi/problems/lockingdoors)
 
-## 13 March 2026
+### 13 March 2026
 
 [*Kattis event*](https://open.kattis.com/contests/xapbdt)
 
@@ -1192,7 +1194,7 @@
 - [Hacky Ordering](https://open.kattis.com/contests/xapbdt/problems/hackyordering)
 - [Losing Leaves](https://open.kattis.com/contests/xapbdt/problems/losingleaves)
 
-## 27 March 2026
+### 27 March 2026
 
 [*Kattis event*](https://open.kattis.com/contests/wowjki)
 
@@ -1208,7 +1210,7 @@
 - [Brass Section](https://open.kattis.com/contests/wowjki/problems/brasssection)
 - [Metro Lines](https://open.kattis.com/contests/wowjki/problems/metrolines)
 
-## 18 September 2026
+### 18 September 2026
 
 [*Kattis event*](https://open.kattis.com/contests/upvyet)
 
@@ -1227,7 +1229,7 @@
 - [Chasing Butterflies](https://open.kattis.com/contests/upvyet/problems/chasingbutterflies)
 - [Crossword](https://open.kattis.com/contests/upvyet/problems/crossword2)
 
-## 2 October 2026
+### 2 October 2026
 
 [*Kattis event*](https://open.kattis.com/contests/vnaguu)
 
@@ -1248,7 +1250,7 @@
 - [Follower Forensics](https://open.kattis.com/contests/vnaguu/problems/followerforensics)
 - [Jump](https://open.kattis.com/contests/vnaguu/problems/jump)
 
-## 6 November 2026
+### 6 November 2026
 
 [*Kattis event*](https://open.kattis.com/contests/pkregp)
 
@@ -1269,7 +1271,7 @@
 - [Calculation Obfuscation](https://open.kattis.com/contests/pkregp/problems/calculationobfuscation)
 - [Genealogy Gumbo](https://open.kattis.com/contests/pkregp/problems/genealogygumbo)
 
-## 20 November 2026
+### 20 November 2026
 
 [*Kattis event*](https://open.kattis.com/contests/ufnyis)
 
@@ -1286,7 +1288,7 @@
 - [Junior Joining](https://open.kattis.com/contests/ufnyis/problems/juniorjoining)
 - [Delphi Danger](https://open.kattis.com/contests/ufnyis/problems/delphidanger)
 
-## 11 December 2026
+### 11 December 2026
 
 [*Kattis event*](https://open.kattis.com/contests/qt3k7e)
 
