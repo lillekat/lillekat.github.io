@@ -75,7 +75,7 @@ Få gerne styr på følgende et par uger inden semesteret går i gang:
 - **Teams**: opret teams meeting og inviter gruppen.
       - sørg for at inviter hele team kanalen og thore 
 - **ReadIT**: Readit har en hånd deadline om **onsdagen** ugen inden ReadIT sendes ud.
-  - Se evt. ældre ReadIT opslag under `templates/readit.md`
+  - Se evt. ældre ReadIT-opslag i [readit.md](readit.md)
   - Billede: 1000 x 500 px
   - [Link til ReadIT](https://itustudent.itu.dk/campus-life/got-something-to-say/readit)
 - **Billboard**: Gør det gerne tidligt, det kan godt tage dem op til en uge at registrere nye opslag.
@@ -102,10 +102,10 @@ Få gerne styr på følgende et par uger inden semesteret går i gang:
 - Udfyld expense settlement form
   - Send expense settlement form, kvitteringer for udlæg + billede af deltagerliste til Department support
 - Opdater Hjemmeside: tilføj opgaver under *past events* & fjern event fra *upcoming*
-  - Brug gerne contestcraper fra terminalen, se guide under `contestcraper/readme.md`
+  - Brug gerne contestscraper fra terminalen, se [contestscraper/readme.md](contestscraper/readme.md)
 - Registrer timer i mTime
 
-- Expense settlement form for non-employees: [expense settlement form](templates/Expense_settlement_form.pdf)
+- Expense settlement form for non-employees: hent den aktuelle blanket hos Department Support (den skifter)
   - ITU contact person: Sarah Grant 
   - Notes for ITU contact person: if DDSA grant, name the alias number
   - remember participation list 
